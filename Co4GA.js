@@ -1,9 +1,9 @@
 self.__u22$config = {
-	handler: "https://cdn.jsdelivr.net/gh/zaka13alt/nosw@main/StlHE.js",
-	client: "https://cdn.jsdelivr.net/gh/zaka13alt/nosw@main/DcKuT.js",
-	bundle: "https://cdn.jsdelivr.net/gh/zaka13alt/nosw@main/HUMyZ.js",
-	config: "https://cdn.jsdelivr.net/gh/zaka13alt/nosw@main/Co4GA.js",
-	loader: "https://cdn.jsdelivr.net/gh/zaka13alt/nosw@main/bQtBk.js",
+	handler: "https://fastly.jsdelivr.net/gh/zaka13alt/nosw@main/StlHE.js",
+	client: "https://fastly.jsdelivr.net/gh/zaka13alt/nosw@main/DcKuT.js",
+	bundle: "https://fastly.jsdelivr.net/gh/zaka13alt/nosw@main/HUMyZ.js",
+	config: "https://fastly.jsdelivr.net/gh/zaka13alt/nosw@main/Co4GA.js",
+	loader: "https://fastly.jsdelivr.net/gh/zaka13alt/nosw@main/bQtBk.js",
 
 	
 	rewriteUrl(url) {

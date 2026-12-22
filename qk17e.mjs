@@ -13,7 +13,7 @@
 import initEpoxy, {
 	EpoxyClient,
 	EpoxyClientOptions,
-} from "https://cdn.jsdelivr.net/npm/@mercuryworkshop/epoxy-tls@2.1.20-1/minimal/epoxy-bundled.js";
+} from "https://fastly.jsdelivr.net/npm/@mercuryworkshop/epoxy-tls@2.1.20-1/minimal/epoxy-bundled.js";
 
 const OPTION_KEYS = ["wisp_v2", "udp_extension_required", "title_case_headers", "redirect_limit", "header_limit", "buffer_size"];
 const enc = new TextEncoder();
